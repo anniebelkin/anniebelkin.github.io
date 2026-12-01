@@ -1,9 +1,5 @@
-# Annie Belkin
+# 🚧 Website under construction.
 
-### Offensive Cybersecurity | AI Security | Penetration Testing
+### I'm currently working on building my personal website.
 
-🚧 Website under construction.
-
-I'm currently working on building my personal website.
-
-[LinkedIn](https://www.linkedin.com/in/anniebelkin/)
+Connect with me on [LinkedIn](https://www.linkedin.com/in/anniebelkin/)
